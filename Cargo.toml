@@ -33,7 +33,7 @@ parquet = { version = "60.0", features = ["arrow"] }
 rayon = "1.12"
 
 # File walking
-walkdir = "2.5"
+walkdir = "3.0"
 globset = "0.4"
 regex = "1.12"
 
